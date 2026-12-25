@@ -1,36 +1,35 @@
-# Customer Note on Delivery Slip and Invoice Module for PrestaShop
+# Order Messages on Invoice and Delivery Slip: free PrestaShop module
 
-This PrestaShop module allows store owners to add custom notes to delivery slips and invoices in PDF format. It is designed to enhance the communication between the store and customers by including additional details or messages directly on the documents.
+Prints the customer's order message on the invoice and delivery slip PDFs, so the people who pack and bill the order see it.
 
-## Features
+## What it does
 
-- **Add Custom Notes**: Easily add personalized notes to the delivery slip and invoice PDFs for each order.
-- **Flexible Customization**: Set default notes or customize them per order based on customer needs.
-- **Seamless Integration**: Works with all versions of PrestaShop, ensuring smooth integration with your store.
-- **Multilingual Support**: Allows you to add notes in multiple languages, catering to an international customer base.
-- **User-Friendly Interface**: Simple and intuitive configuration page in the PrestaShop back office for easy management.
+- Adds the messages written for the order, with the customer's name, to the invoice PDF.
+- Adds the same messages to the delivery slip PDF.
+- Prints nothing when the order has no message.
+
+There is nothing to configure. The message a customer writes during checkout appears in the PDFs automatically.
 
 ## Installation
 
-1. Download the module from the GitHub repository.
-2. Log in to your PrestaShop back office.
-3. Navigate to the "Modules" section and click "Add a new module."
-4. Upload the downloaded module file.
-5. Install the module and configure it according to your preferences.
+1. Download `addnotepdf-1.0.1.zip` from the [latest release](https://github.com/iamshoaibktk/addnotepdf/releases/latest).
+2. Go to **Modules > Module Manager > Upload a module** and upload the zip.
 
-## Configuration
-
-Once installed, you can configure the module by navigating to **Modules > Customer Note on Delivery Slip and Invoice**. Here, you can set default notes, customize notes for individual orders, and select the documents where the notes should appear.
-
-## Usage
-
-After configuration, the notes will automatically be included in the delivery slip and invoice PDFs generated for each order. This module provides a convenient way to communicate additional information, thank customers, or include special instructions with their orders.
+To update, upload the new zip the same way.
 
 ## Compatibility
 
-- PrestaShop 1.6.x and above
-- Multilingual and multi-currency support
+- PrestaShop 1.6, 1.7, 8 and 9
+- Version 1.0.1 was tested on PrestaShop 9.2.2
 
-## Contributing
+## Changelog
 
-Contributions are welcome! If you have any ideas for improvements or find any issues, please feel free to create a pull request or open an issue on the GitHub repository.
+**1.0.1**
+- Names and messages are escaped, so special characters such as < and & print correctly
+- Line breaks in the message are kept
+
+## Support
+
+Questions, help with installation or a custom PrestaShop module: iamshoaibktk@gmail.com, [WhatsApp +92 345 9016286](https://wa.me/923459016286) or [Fiverr](https://www.fiverr.com/shoaibktk). For bugs, open an issue in this repository.
+
+More free modules and themes: https://github.com/iamshoaibktk

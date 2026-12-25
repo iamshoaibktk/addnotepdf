@@ -36,7 +36,7 @@ class Addnotepdf extends Module
     {
         $this->name = 'addnotepdf';
         $this->tab = 'billing_invoicing';
-        $this->version = '1.0.0';
+        $this->version = '1.0.1';
         $this->author = 'shoaibktk';
         $this->need_instance = 0;
 
